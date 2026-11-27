@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Secrets and Environment Variables
+.env
+*.env
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Vector Store persistence & temporary data
+.vector_store/
+.test_vector_store/
+.live_test_store/
+.eval_vector_store/
+.eval_store/
+*.npy
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Streamlit runtime
+.streamlit/
